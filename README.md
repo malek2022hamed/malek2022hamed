@@ -2,7 +2,6 @@
 
 <a href="https://malek2022hamed.github.io/malek2022hamed/"><img src="assets/hero.svg" width="100%" alt="Two hands made of digits touch; the spark turns into a chart, then the name MALEK. Data Analyst, Egypt."></a>
 
-<a href="https://malek2022hamed.github.io/malek2022hamed/"><img src="assets/btn-play.svg" height="40" alt="Touch the hands (interactive version)"></a>
 <a href="https://malekhamed.online"><img src="assets/btn-site.svg" height="40" alt="Portfolio"></a>
 <a href="https://linkedin.com/in/malek-muhammed-hamed"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
 
