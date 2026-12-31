@@ -20,10 +20,10 @@ More case studies at [malekhamed.online](https://malekhamed.online).
 
 ## Tech stack
 
-<img src="assets/tech.svg" width="100%" alt="Tech stack: Power BI, DAX, Power Query, Power Pivot, Excel, Google Sheets, SQL, Python, pandas, Jupyter, SQLite, Star schema, JavaScript, TypeScript, React, Node.js, HTML, CSS, Git, Three.js, Chart.js, Vite, Capacitor, Electron, Kotlin">
+<img src="assets/tech.svg" width="100%" alt="Tech stack: Power BI, DAX, Power Query, Power Pivot, Excel, Google Sheets, SQL, Python, pandas, Jupyter, SQLite, Star schema, JavaScript, TypeScript, React, Node.js, HTML / CSS, Git, Three.js, Chart.js, Vite, Capacitor, Electron, Kotlin, Claude, Prompt design, AI-assisted analysis, AI-assisted coding">
 
 ## Skills
 
-<img src="assets/skills.svg" width="100%" alt="Skills, from question to decision: requirements, stakeholder communication, process analysis, data cleaning, CSV workflows, data modelling, statistical analysis, dashboard design, KPI reporting, financial analysis, behavioural analysis, budgeting frameworks">
+<img src="assets/skills.svg" width="100%" alt="Skills, from question to decision: Requirements, Stakeholder comms, Process analysis, Client management, Team leadership, Data cleaning, Data validation, Power Query ETL, CSV workflows, Exploratory analysis, Data modelling, Star schema design, DAX measures, Statistical analysis, Trend analysis, Dashboard design, Data visualisation, KPI reporting, Data storytelling, Presenting findings, Financial analysis, Behavioural analysis, Forecasting, Budgeting frameworks, Recommendations">
 
 <sub>Hands based on an illustration by rawpixel.com / Freepik.</sub>
