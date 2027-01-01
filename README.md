@@ -7,6 +7,10 @@
 
 </div>
 
+I'm Malek, a data and business analyst in Egypt. I turn operations and finance data into Power BI dashboards that help people decide what to do next. Before moving into data, I worked in fleet dispatch and client accounts, so I know the operations side of the numbers too.
+
+**Open to data analyst, business analyst and BI roles, remote or with relocation.**
+
 <img src="assets/stats.svg" width="100%" alt="11 case studies, 30+ courses and certificates, 825 own transactions analysed, in data since 2024">
 
 ## Selected work
